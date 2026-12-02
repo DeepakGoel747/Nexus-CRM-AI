@@ -1,0 +1,17 @@
+{
+  "short_name": "Nexus",
+  "name": "Nexus CRM",
+  "description": "A modern open-source CRM",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/images/nexus-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
