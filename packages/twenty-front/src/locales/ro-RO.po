@@ -2833,10 +2833,10 @@ msgstr "Adăugați serverul Twenty MCP în fișierul dvs. de configurare LibreCh
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "Adăugați serverul Twenty la distanță cu linkul de instalare al LM Studio."
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: LKT9qc
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "Adăugați aceste înregistrări la furnizorul dvs. DNS. Twenty le verifică automat."
+msgid "Add these records at your DNS provider. Nexus checks them automatically."
+msgstr ""
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -5138,10 +5138,10 @@ msgstr "Creează automat înregistrări pentru persoane când primiți sau trimi
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Instalați automat această aplicație pe fiecare spațiu de lucru creat nou"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: CjTPOY
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Selectat automat de Twenty pentru acest mod."
+msgid "Automatically selected by Nexus for this mode."
+msgstr ""
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -5655,11 +5655,6 @@ msgstr "Bronz"
 msgid "Brown"
 msgstr "Maro"
 
-#. js-lingui-id: hKAV/O
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Browse partners"
-msgstr "Răsfoiește partenerii"
-
 #. js-lingui-id: GliY5Z
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
 msgid "Browse the marketplace"
@@ -5778,11 +5773,6 @@ msgstr "de {author}"
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "by {trimmedAuthor}"
 msgstr "de {trimmedAuthor}"
-
-#. js-lingui-id: 8Pfllj
-#: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the"
-msgstr "Folosind Twenty, sunteți de acord cu"
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -10956,6 +10946,11 @@ msgstr "S-au deconectat {successfulCount} din {totalCount} conexiuni. Nu s-au pu
 msgid "Discount"
 msgstr "Reducere"
 
+#. js-lingui-id: OJscOY
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Discover the project and learn how to use Nexus CRM."
+msgstr ""
+
 #. js-lingui-id: xt4a74
 #: src/modules/settings/security/components/SettingsSecurityAuthProvidersOptionsList.tsx
 msgid "Discoverable"
@@ -11786,7 +11781,6 @@ msgstr "altfel dacă"
 
 #. js-lingui-id: O3oNi5
 #: src/modules/activities/emails/utils/getMessageChannelLabel.ts
-#: src/modules/auth/sign-in-up/components/internal/SignInUpEmailField.tsx
 #: src/modules/object-record/object-filter-dropdown/constants/ActorSourceFilterOptions.ts
 #: src/modules/object-record/record-field/ui/form-types/components/FormEmailsFieldInput.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/EmailsFieldInput.tsx
@@ -12602,6 +12596,11 @@ msgstr "Introduceți valoarea pentru {fieldLabel}"
 msgid "Enter values, comma-separated"
 msgstr "Introdu valorile, separate prin virgule"
 
+#. js-lingui-id: NgaR6B
+#: src/modules/auth/sign-in-up/components/internal/SignInUpPasswordField.tsx
+msgid "Enter your password"
+msgstr ""
+
 #. js-lingui-id: EgRpNk
 #: src/modules/workflow/workflow-steps/workflow-actions/form-action/constants/FormFieldDefaultTexts.ts
 msgid "Enter your text"
@@ -13341,6 +13340,16 @@ msgstr "Explică acest flux de lucru"
 #: src/modules/ai-chat/suggested-prompts/contextual-suggested-prompts.ts
 msgid "Explain what this workflow does, step by step."
 msgstr "Explică ce face acest flux de lucru, pas cu pas."
+
+#. js-lingui-id: R7Xq+d
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Explore experimental features. Some features are still in beta and may change."
+msgstr ""
+
+#. js-lingui-id: 2PsA57
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Explore Nexus"
+msgstr ""
 
 #. js-lingui-id: xQlpmk
 #: src/pages/settings/developers/tabs/SettingsDevelopersCliTab.tsx
@@ -14715,11 +14724,6 @@ msgstr "Foldere"
 msgid "Follow for me"
 msgstr "Urmărește pentru mine"
 
-#. js-lingui-id: I7Exsw
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Follow us on X"
-msgstr "Urmăriți-ne pe X"
-
 #. js-lingui-id: y6sq5j
 #: src/modules/inbox/components/AiChatThreadFollowersField.tsx
 msgid "Following"
@@ -15252,7 +15256,6 @@ msgstr "Primește doar această înregistrare: rolul său nu poate accesa {objec
 #: src/modules/getting-started/components/GettingStartedOpenedSection.tsx
 #: src/modules/getting-started/components/GettingStartedSidebarCard.tsx
 #: src/modules/getting-started/components/GettingStartedSidebarCard.tsx
-#: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 #: src/pages/getting-started/GettingStartedPage.tsx
 #: src/pages/getting-started/GettingStartedPage.tsx
 msgid "Getting started"
@@ -15900,11 +15903,6 @@ msgstr "Ridicată"
 #: src/modules/advanced-text-editor/extensions/slash-command/DefaultSlashCommands.ts
 msgid "Highlighted quotation"
 msgstr "Citat evidențiat"
-
-#. js-lingui-id: 1ETc0T
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Hire a partner to help you implement and customize Twenty."
-msgstr "Angajați un partener care să vă ajute să implementați și să personalizați Twenty."
 
 #. js-lingui-id: i0qMbr
 #: src/modules/ai-chat/instance/components/AiChatNewThreadPageActions.tsx
@@ -17361,16 +17359,6 @@ msgstr "john.doe@example.com"
 msgid "Join {workspaceName} team"
 msgstr "Alătură-te echipei {workspaceName}"
 
-#. js-lingui-id: 31TuIx
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Join our Discord"
-msgstr "Alăturați-vă pe Discord."
-
-#. js-lingui-id: cIo6Vk
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Join the community"
-msgstr "Alăturați-vă comunității"
-
 #. js-lingui-id: ffWso3
 #: src/modules/activities/calendar/components/CalendarEventCallRecorderAvatar.tsx
 msgid "Joining"
@@ -17410,6 +17398,12 @@ msgstr "Widget Kanban"
 msgid "Keep executing the next nodes even if this one fails"
 msgstr "Continuă executarea nodurilor următoare chiar dacă acesta eșuează"
 
+#. js-lingui-id: M9BNH1
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep Nexus"
+msgstr ""
+
 #. js-lingui-id: AHYRpC
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my clicks"
@@ -17424,12 +17418,6 @@ msgstr "Păstrați urmărirea deschiderilor mele"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "Păstrați urmărirea deschiderilor și clicurilor mele"
-
-#. js-lingui-id: TOIQKe
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "Păstrează Twenty"
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -19652,10 +19640,10 @@ msgstr "Modelul este obligatoriu"
 msgid "Model tier · switches to an allowed model"
 msgstr "Nivel de model · trece la un model permis"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: UOfJ4/
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Modelul utilizat când discuți cu Twenty"
+msgid "Model used when you chat with Nexus"
+msgstr ""
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/utils/getSettingsAiTabs.ts
@@ -20671,6 +20659,36 @@ msgstr "Săptămâna viitoare"
 #: src/modules/ai-chat/tool-calls/components/AiChatApprovalReviewDeck.tsx
 msgid "Next: {nextTitles}"
 msgstr "Următoarele: {nextTitles}"
+
+#. js-lingui-id: /cc//N
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Nexus Changelog"
+msgstr ""
+
+#. js-lingui-id: O+Xlrr
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Nexus CRM is built on the Twenty open-source CRM project. Explore the upstream project and its community."
+msgstr ""
+
+#. js-lingui-id: bGEbnX
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Nexus Documentation"
+msgstr ""
+
+#. js-lingui-id: 1m6boC
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+msgid "Nexus fields"
+msgstr ""
+
+#. js-lingui-id: YGDncp
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Nexus fills each level with the best model that meets your requirements"
+msgstr ""
+
+#. js-lingui-id: 2tmez9
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Nexus on GitHub"
+msgstr ""
 
 #. js-lingui-id: ulck7h
 #: src/modules/object-record/record-merge/utils/getPositionWordLabel.ts
@@ -22775,6 +22793,11 @@ msgstr "Deschideți integrarea oficială Twenty cu ChatGPT pentru spațiul dvs. 
 msgid "Open webhook settings"
 msgstr "Deschide setările webhook"
 
+#. js-lingui-id: hbDcIA
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Open-source foundation"
+msgstr ""
+
 #. js-lingui-id: OV5wZZ
 #: src/modules/getting-started/components/GettingStartedOpenedSection.tsx
 #: src/modules/navigation-menu-item/display/sections/components/NavigationDrawerOpenedSection.tsx
@@ -23310,10 +23333,10 @@ msgstr "Layouturi de pagină"
 msgid "Page name"
 msgstr "Numele paginii"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: boJlGf
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Pagina nu a fost găsită | Twenty"
+msgid "Page Not Found"
+msgstr ""
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -23384,11 +23407,6 @@ msgstr "Cod de partener aplicat"
 #: src/modules/settings/billing/components/SettingsBillingPartnerCodeForm.tsx
 msgid "Partner codes can only be added during the free trial."
 msgstr "Codurile de partener pot fi adăugate doar în timpul perioadei de probă gratuite."
-
-#. js-lingui-id: mPkInZ
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Partners"
-msgstr "Parteneri"
 
 #. js-lingui-id: 8ZsakT
 #: src/modules/auth/sign-in-up/components/internal/SignInUpPasswordField.tsx
@@ -23932,6 +23950,11 @@ msgstr "Reconectați căsuța poștală {mailboxHandle} pentru a vă actualiza a
 #: src/modules/error-handler/components/internal/AppErrorDisplay.tsx
 msgid "Please refresh the page."
 msgstr "Reîncarcă pagina."
+
+#. js-lingui-id: gHNBCu
+#: src/modules/auth/sign-in-up/components/FooterNote.tsx
+msgid "Please review the"
+msgstr ""
 
 #. js-lingui-id: wCgL30
 #: src/pages/settings/data-model/new-field/SettingsObjectNewFieldConfigure.tsx
@@ -24657,11 +24680,6 @@ msgstr "Citiți și scrieți {target}"
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
 msgid "Read and write data model configuration"
 msgstr "Citiți și scrieți configurația modelului de date"
-
-#. js-lingui-id: 549d7o
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Read changelog"
-msgstr "Citește jurnalul modificărilor"
 
 #. js-lingui-id: ibPuCP
 #: src/pages/settings/applications/components/SettingsClaimApplicationSection.tsx
@@ -28495,11 +28513,6 @@ msgstr "Afișează pe"
 msgid "Show only rows with errors"
 msgstr "Afișează doar rândurile cu erori"
 
-#. js-lingui-id: 9u2I/P
-#: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
-msgid "Show the Getting started page and sidebar card, and open it on landing during the trial."
-msgstr "Afișați pagina de inițiere și cardul din bara laterală și deschideți-o la accesare în timpul perioadei de probă."
-
 #. js-lingui-id: fTPKt5
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Show the Privacy tab and enforce its AI data policy and data sharing settings. Turning this off lifts any stored policy. Enable after the instance upgrade completes."
@@ -29317,11 +29330,6 @@ msgstr "Status"
 #: src/modules/object-core/workflows/constants/WorkflowCoreTableColumns.tsx
 msgid "Statuses"
 msgstr "Stări"
-
-#. js-lingui-id: oCQwvS
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Stay up to date with product news and community updates."
-msgstr "Rămâneți la curent cu noutățile despre produs și actualizările comunității."
 
 #. js-lingui-id: lATgy+
 #: src/modules/workflow/workflow-steps/filters/components/WorkflowStepFilterGroupOptionsDropdown.tsx
@@ -32113,11 +32121,6 @@ msgstr "Încearcă din nou într-un moment"
 msgid "Try our REST or GraphQL API playgrounds"
 msgstr "Încercați playground-urile noastre REST sau GraphQL pentru API"
 
-#. js-lingui-id: 3WWUB9
-#: src/pages/settings/community/SettingsCommunity.tsx
-msgid "Try our upcoming features. Note they are still in beta. Please bear with us and report any issues you find."
-msgstr "Încearcă funcționalitățile noastre viitoare. Reține că sunt încă în versiune beta. Te rugăm să ai răbdare cu noi și să raportezi orice problemă pe care o găsești."
-
 #. js-lingui-id: LQdi+H
 #: src/modules/auth/sign-in-up/components/EmailVerificationSent.tsx
 msgid "Try with another email"
@@ -32191,16 +32194,25 @@ msgstr "Twenty adaugă persoanele cărora le trimiți e-mailuri și cu care te �
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
 
+#. js-lingui-id: ucBgr1
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Twenty Discord"
+msgstr ""
+
 #. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
 #: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
 msgid "Twenty fields"
 msgstr "Câmpuri Twenty"
 
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty completează fiecare nivel cu cel mai bun model care îndeplinește cerințele dvs."
+#. js-lingui-id: GMHbeq
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Twenty on X"
+msgstr ""
+
+#. js-lingui-id: Mon4Gy
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Twenty Source Code"
+msgstr ""
 
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
@@ -33282,6 +33294,11 @@ msgstr "Upsert finalizat pentru {objectLabel}"
 #: src/modules/ai/constants/CrudToolStatusLabels.ts
 msgid "Upserting {objectLabel}"
 msgstr "Se efectuează upsert pentru {objectLabel}"
+
+#. js-lingui-id: o13zZ9
+#: src/pages/settings/community/SettingsCommunity.tsx
+msgid "Upstream Releases"
+msgstr ""
 
 #. js-lingui-id: 87NUzq
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationRedirectURIsTable.tsx
@@ -34443,10 +34460,10 @@ msgstr "Limita săptămânală de utilizare personală a AI a fost atinsă. Acum
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: cgjsla
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Bun venit la Twenty"
+msgid "Welcome to Nexus CRM"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -34743,6 +34760,11 @@ msgstr "Fără cod de apelare"
 #: src/pages/onboarding/UpgradeFreeTrial.tsx
 msgid "without credit card"
 msgstr "fără card de credit"
+
+#. js-lingui-id: UWHEkW
+#: src/modules/auth/sign-in-up/components/internal/SignInUpEmailField.tsx
+msgid "Work email"
+msgstr ""
 
 #. js-lingui-id: pUiINK
 #. placeholder {0}: formatRoundedDuration(workDurationMs)
